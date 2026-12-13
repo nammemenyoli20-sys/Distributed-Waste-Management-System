@@ -187,3 +187,4 @@ Adding a new cached path? Check it does not overlap an existing pattern. `/asset
 - `SUB_MODULES.md` — Feature 7, "CDN & cache headers" (IMP, TEST and DOC branches)
 - `CONTRIBUTING.md` — Infrastructure section and Definition of Done
 - `infrastructure/cdn/cache-policy.json` — the policy itself
+- Objective: chore
