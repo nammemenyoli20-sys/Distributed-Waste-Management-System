@@ -39,7 +39,17 @@ The policy resolves this by caching each kind of file according to how often it 
 | `manifest` | `/manifest.webmanifest` | `public, max-age=3600` | The PWA manifest rarely changes; 1 hour is a safe default. |
 | `hashed-assets` | `/assets/*` | `public, max-age=31536000, immutable` | Filenames contain a content hash, so a changed file always gets a new URL. Cached for 1 year. |
 | `static-media` | `/icons/*`, `/fonts/*` | `public, max-age=2592000` | Unhashed but rarely changing: 30 days. |
-| `locales` | `/locales/*` | `public, max-age=3600` | Translation files are unhashed and edited by people; they should refresh within an hour. |
+| `locales` | `/locales/*` | `public, max-age=3600` | Translation files are unhashed and edited by people; they should refresh within an hour.
+API responses — private data must not be cached
+
+The static frontend cache rules above do not apply to API responses. Responses from /v1/api/* may contain user-specific or tenant-specific information and must not be stored by shared caches or browsers.
+
+The API server must return:
+
+Cache-Control: private, no-store
+
+This prevents sensitive API responses from being stored in browser caches or shared CDN caches. Do not apply the public caching rules used for static frontend assets to API responses.
+
 
 ### How to read a `Cache-Control` value
 
