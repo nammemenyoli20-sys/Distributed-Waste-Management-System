@@ -190,4 +190,4 @@ Adding a new cached path? Check it does not overlap an existing pattern. `/asset
 - `CONTRIBUTING.md` — Infrastructure section and Definition of Done
 - [infrastructure/cdn/cache-policy.json](https://github.com/tembuckuslar/Distributed-Waste-Management-System/blob/feat/chore/tembuck_uslar/cdn-config/infrastructure/cdn/cache-policy.json) — the CDN cache policy implementation
 
-**Objective:** \chore`
+**Objective:** `chore`
