@@ -187,5 +187,4 @@ Adding a new cached path? Check it does not overlap an existing pattern. `/asset
 - `SUB_MODULES.md` — Feature 7, "CDN & cache headers" (IMP, TEST and DOC branches)
 - `CONTRIBUTING.md` — Infrastructure section and Definition of Done
 - [infrastructure/cdn/cache-policy.json](https://github.com/tembuckuslar/Distributed-Waste-Management-System/blob/feat/chore/tembuck_uslar/cdn-config/infrastructure/cdn/cache-policy.json) — the CDN cache policy implementation
-— the policy itself
 - Objective: chore
