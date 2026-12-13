@@ -43,7 +43,7 @@ The policy resolves this by caching each kind of file according to how often it 
 
 ### API responses — private data must not be cached
 
-The static frontend cache rules above do not apply to API responses.Responses from `/v1/api/*` may contain user-specific or tenant-specific information
+The static frontend cache rules above do not apply to API responses.Responses from `/v1/api/*` may contain user-specific or tenant-specific information and must not be stored by shared caches or browsers.
 
 The API server must return:
 
